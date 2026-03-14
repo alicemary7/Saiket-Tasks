@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">NexGen</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Innovate Your Future</h1>
+            <p>We build digital experiences that empower your business to reach new heights.</p>
+            <button id="hero-btn" class="btn">Get Started</button>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Custom, responsive websites tailored to your specific needs.</p>
+            </div>
+            <div class="card">
+                <h3>UI/UX Design</h3>
+                <p>Beautiful, intuitive interfaces that your users will love.</p>
+            </div>
+            <div class="card">
+                <h3>Digital Marketing</h3>
+                <p>Strategies to grow your online presence and reach more customers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Your Email" required>
+                <small id="email-error" class="error-msg">Please enter a valid email address.</small>
+            </div>
+            <div class="form-group">
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="success-msg" class="success-msg">Message sent successfully!</p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 NexGen Solutions. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

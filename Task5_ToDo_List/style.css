@@ -1,0 +1,81 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.app-container {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+h1 { text-align: center; color: #333; margin-bottom: 20px; }
+.input-container {
+    display: flex;
+    margin-bottom: 20px;
+}
+#task-input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    border-radius: 6px 0 0 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+#task-input:focus { border-color: #fda085; }
+#add-btn {
+    padding: 12px 20px;
+    background-color: #fda085;
+    color: white;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+#add-btn:hover { background-color: #f68a65; }
+#task-list { list-style: none; }
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    border-left: 4px solid transparent;
+    transition: all 0.2s;
+}
+.task-item:hover { background: #f1f1f1; }
+.task-item.completed {
+    opacity: 0.7;
+    border-left-color: #4caf50;
+}
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #888;
+}
+.task-text {
+    flex: 1;
+    cursor: pointer;
+    word-break: break-all;
+}
+.actions { display: flex; gap: 10px; }
+.actions button {
+    background: none; border: none; cursor: pointer; color: #888; transition: color 0.2s; font-size: 1rem;
+}
+.edit-btn:hover { color: #2196F3; }
+.delete-btn:hover { color: #f44336; }
+.edit-input {
+    flex: 1;
+    padding: 5px;
+    margin-right: 10px;
+}
